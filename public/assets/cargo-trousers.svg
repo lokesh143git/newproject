@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 875" role="img" aria-label="Tapered cargo trousers">
+  <rect width="700" height="875" fill="#e2e1d8"/>
+  <path d="M230 132h240l36 672h-112l-44-390-44 390H194z" fill="#5a6658"/>
+  <rect x="226" y="132" width="248" height="70" rx="10" fill="#444f44"/>
+  <path d="M350 202v580" stroke="#414b41" stroke-width="14"/>
+  <rect x="208" y="382" width="92" height="112" rx="10" fill="#71806c"/>
+  <rect x="400" y="382" width="92" height="112" rx="10" fill="#71806c"/>
+  <path d="M232 430h44M424 430h44" stroke="#d9dfd4" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 875" role="img" aria-label="Court street sneakers">
+  <rect width="700" height="875" fill="#e2e7e8"/>
+  <ellipse cx="350" cy="676" rx="250" ry="34" fill="#bcc9cf"/>
+  <path d="M150 512c86-24 151-76 199-156 41 72 113 113 217 123 60 6 90 42 94 108H111c-5-35 8-60 39-75z" fill="#44545e"/>
+  <path d="M142 568h516c18 0 30 15 24 32l-18 50H96l-14-42c-8-24 18-40 60-40z" fill="#fff8ec"/>
+  <path d="M270 430l126 112M320 394l120 124M376 430l101 83" stroke="#fff8ec" stroke-width="14" stroke-linecap="round"/>
+  <path d="M246 545h120" stroke="#c54d37" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="523" cy="530" r="18" fill="#25343c"/>
+</svg>

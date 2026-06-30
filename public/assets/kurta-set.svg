@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 875" role="img" aria-label="Printed straight kurta set">
+  <rect width="700" height="875" fill="#f5dfda"/>
+  <path d="M190 230l96-72h128l96 72-42 118-54-24 34 392H252l34-392-54 24z" fill="#bf5d59"/>
+  <path d="M285 158l65 90 65-90v246H285z" fill="#f7c8b8"/>
+  <g fill="#fff8ec" opacity=".9">
+    <circle cx="278" cy="430" r="12"/><circle cx="347" cy="390" r="10"/><circle cx="423" cy="454" r="13"/><circle cx="314" cy="555" r="14"/><circle cx="396" cy="620" r="11"/>
+  </g>
+  <path d="M258 716h185l25 84H232z" fill="#7b3945"/>
+  <path d="M188 336l-72 240 65 20 62-224zM512 336l72 240-65 20-62-224z" fill="#a54d55"/>
+</svg>

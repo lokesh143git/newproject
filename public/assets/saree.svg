@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 875" role="img" aria-label="Hand block saree">
+  <rect width="700" height="875" fill="#f2dfe3"/>
+  <path d="M306 156c84 28 137 100 159 217 23 119 63 235 120 348H282c-60-126-58-248 4-366 32-61 38-128 20-199z" fill="#9a6268"/>
+  <path d="M274 188c-62 72-94 152-95 240-1 112-28 207-81 285h218c-34-99-32-197 7-294 26-65 10-142-49-231z" fill="#d8a0a0"/>
+  <path d="M256 278c90 116 140 263 150 441" fill="none" stroke="#fff8ec" stroke-width="18" opacity=".75"/>
+  <g fill="#fff8ec" opacity=".9">
+    <circle cx="401" cy="366" r="12"/><circle cx="451" cy="482" r="11"/><circle cx="496" cy="616" r="13"/><circle cx="234" cy="520" r="12"/><circle cx="275" cy="642" r="11"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 875" role="img" aria-label="Washed denim overshirt">
+  <rect width="700" height="875" fill="#d9e2e5"/>
+  <circle cx="548" cy="122" r="84" fill="#f5ead8"/>
+  <path d="M161 238l115-74h148l115 74-58 112-48-28 18 410H249l18-410-48 28z" fill="#54748b"/>
+  <path d="M276 164l74 79 74-79v210H276z" fill="#6f91a9"/>
+  <path d="M349 244v488M275 384h150M284 486h132" stroke="#dce9ef" stroke-width="10"/>
+  <path d="M214 276l-82 294 76 21 79-270zM486 321l79 270 76-21-82-294z" fill="#47677f"/>
+  <circle cx="350" cy="410" r="8" fill="#f5ead8"/><circle cx="350" cy="488" r="8" fill="#f5ead8"/><circle cx="350" cy="566" r="8" fill="#f5ead8"/>
+  <rect x="80" y="760" width="540" height="24" rx="12" fill="#b7c6cb"/>
+</svg>

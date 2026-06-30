@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 875" role="img" aria-label="Textured mini sling bag">
+  <rect width="700" height="875" fill="#eee0cd"/>
+  <path d="M228 308c12-125 232-125 244 0" fill="none" stroke="#5f4631" stroke-width="32" stroke-linecap="round"/>
+  <rect x="184" y="300" width="332" height="332" rx="44" fill="#916f4a"/>
+  <path d="M184 406h332" stroke="#6f5136" stroke-width="18"/>
+  <rect x="304" y="446" width="92" height="70" rx="14" fill="#d8b36f"/>
+  <path d="M226 632l-52 128M474 632l52 128" stroke="#5f4631" stroke-width="20" stroke-linecap="round"/>
+  <g stroke="#a98762" stroke-width="5" opacity=".55">
+    <path d="M222 346h256M222 462h256M222 578h256"/>
+  </g>
+</svg>
